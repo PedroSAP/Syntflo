@@ -1,0 +1,7 @@
+flask
+pandas
+torch
+transformers>=4.35.0
+accelerate
+gunicorn
+python-dotenv
